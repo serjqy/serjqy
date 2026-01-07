@@ -63,8 +63,3 @@
     <li>Github : <a href="https://github.com/serjqy" target="_blank">Github</a></li>
   </ul>
 </div>
-<br clear="both">
-
-<img src="https://raw.githubusercontent.com/serjqy/serjqy/output/snake.svg" alt="Snake animation" />
-
-###
