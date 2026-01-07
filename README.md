@@ -59,8 +59,8 @@
 
 <div align="left">
   <ul>
-    <li><a href="mailto:serhiinote@gmail.com">Email</a></li>
-    <li><a href="https://github.com/serjqy" target="_blank">Github</a></li>
+    <li>Email : <a href="mailto:serhiinote@gmail.com"> Send Email</a></li>
+    <li>Github : <a href="https://github.com/serjqy" target="_blank">Github</a></li>
   </ul>
 </div>
 <br clear="both">
