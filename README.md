@@ -60,6 +60,6 @@
 <div align="left">
   <ul>
     <li>Email : <a href="mailto:serhiinote@gmail.com"> Send Email</a></li>
-    <li>Github : <a href="https://github.com/serjaydc" target="_blank">Github</a></li>
+    <li>LinkedIn : <a href="https://www.linkedin.com/in/serjay" target="_blank">Github</a></li>
   </ul>
 </div>
